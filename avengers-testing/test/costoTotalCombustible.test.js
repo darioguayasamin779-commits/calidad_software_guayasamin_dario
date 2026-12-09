@@ -1,6 +1,12 @@
-const { costoTotalCombustible } = require('../src/costoTotalCombustible');
+const {costoCombustible} = require('../src/costoTotalCombustible');
 
-test('calcular el costo total del combustible', () => {
-    const resultado = costoTotalCombustible(100, 60, 0.15);
-    expect(resultado).toBe(6900);
+test('costoCombustible', () => {
+    const resultado = costoCombustible(10, 5, 0.15);
+    expect(resultado).toBe(57.5);
 });
+
+test('costoCombustible 2 ', () => {
+    const resultado = costoCombustible(10, 500, 0.15);
+    expect(resultado).toBe(5750);
+});
+
