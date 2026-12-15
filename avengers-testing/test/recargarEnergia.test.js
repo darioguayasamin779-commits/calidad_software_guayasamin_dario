@@ -1,11 +1,11 @@
-const { recargarEnergia } = require('../src/recargarEnergia');
+const {recargarEnergia} = require('../src/recargarEnergia');
 
-test('recargar la Energia', () => {
+test('recargarEnergia', () => {
     const resultado = recargarEnergia(100, 50);
     expect(resultado).toBe(150);
 });
 
-test('recargar la recarga de energia', () => {
-    const resultado = recargarEnergia(70, 50);
-    expect(resultado).toBe(120);
+test('Recarga de energia con valores negativos', () => {
+    const resultado = recargarEnergia(100, -20);
+    expect(resultado).toBe(80);
 });

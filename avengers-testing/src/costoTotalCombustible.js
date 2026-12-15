@@ -1,8 +1,6 @@
-function costoTotalCombustible(
-    cantidad,
-    costo, impuesto) {
-        const subTotal = cantidad * costo;
-        const total = subTotal + (subTotal * impuesto);
-        return total;
+function costoCombustible(cantidad, costo, impuesto) {
+    const subtotal = cantidad * costo;
+    const total = subtotal + (subtotal * impuesto);
+    return total;
 }
-module.exports = { costoTotalCombustible };
+ module.exports = {costoCombustible};

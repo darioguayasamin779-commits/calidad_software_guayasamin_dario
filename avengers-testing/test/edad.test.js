@@ -1,6 +1,6 @@
-const { caulcularEdad, calcularEdad} = require('../src/edad');
+const {calcularEdad} = require('../src/edad');
 
-test('caulcularEdad', () => {
-    const resultado = calcularEdad(2026, 2006)
-    expect(resultado).toBe(20);
+test('calcularEdad', () => {
+    const resultado = calcularEdad(2007, 2026);
+    expect(resultado).toBe(19);
 });
